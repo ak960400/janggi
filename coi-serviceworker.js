@@ -2,7 +2,7 @@
 /* 쩝이님장기: 장기 AI(멀티스레드 엔진)에 필요한 COOP/COEP 머리말 + 오프라인 저장(한 번 열면 인터넷 없이도 열림) */
 let coepCredentialless=!1;
 if("undefined"==typeof window){
-  const CACHE='jjeobi-janggi-3';
+  const CACHE='jjeobi-janggi-4';
   const FILES=['./','./index.html','./manifest.webmanifest','./icon.png','./coi-serviceworker.js',
     './engine/bridge.js','./engine/stockfish.js','./engine/stockfish.wasm','./engine/stockfish.worker.js','./engine/janggi.nnue.1','./engine/janggi.nnue.2'];
   self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).catch(()=>{}).then(()=>self.skipWaiting()))});
